@@ -2,9 +2,9 @@
 
 https://rustorizer.tsx.md
 
-Drop a PNG, get an SVG. The page runs [Rustorizer](https://github.com/dqev/rustorizer), Dev
-Chauhan's raster to SVG engine, as WebAssembly in the visitor's browser. No server converts
-anything and no image is uploaded, so hosting it is a few static files.
+Drop a PNG, get an SVG. The page runs [Rustorizer](https://github.com/dqev/rustorizer), a raster
+to SVG engine, as WebAssembly in the visitor's browser. No server converts anything and no image
+is uploaded, so hosting it is a few static files.
 
 This is an unofficial build. The engine is used unchanged, pinned to one commit in
 `wasm/Cargo.toml`.
